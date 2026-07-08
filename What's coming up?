@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>This Fortnight's Card — Urban Muaythai</title>
+<!--[if mso]>
+<noscript>
+<xml>
+<o:OfficeDocumentSettings>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml>
+</noscript>
+<style>
+  table {border-collapse:collapse;}
+  * {font-family: Arial, Helvetica, sans-serif !important;}
+</style>
+<![endif]-->
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+  table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+  img { -ms-interpolation-mode: bicubic; border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+  body { margin: 0; padding: 0; width: 100% !important; height: 100% !important; background-color: #16161a; }
+  .display { font-family: 'Anton', Impact, 'Arial Narrow Bold', Arial, sans-serif; }
+  .body-font { font-family: 'Inter', Arial, Helvetica, sans-serif; }
+
+  @media screen and (max-width: 600px) {
+    .email-container { width: 100% !important; }
+    .fluid-pad { padding-left: 18px !important; padding-right: 18px !important; }
+    .hero-h1 { font-size: 40px !important; letter-spacing: 1px !important; }
+    .stub-td { display: block !important; width: 100% !important; border-right: none !important; border-bottom: 2px dashed #16161a !important; }
+    .stub-content-td { display: block !important; width: 100% !important; padding-top: 18px !important; }
+    .stamp-cell { transform: none !important; }
+    .recap-label { display: block !important; width: 100% !important; margin-bottom: 4px !important; }
+  }
+
+  /* Interactive states — enhance where supported (Apple Mail, Gmail webmail, Outlook.com), degrade gracefully elsewhere */
+  .ticket-card { transition: box-shadow 0.2s ease, transform 0.2s ease; }
+  .ticket-card:hover { box-shadow: 0 10px 24px rgba(27,31,59,0.22); transform: translateY(-3px); }
+  .cal-btn { transition: background-color 0.15s ease; cursor: pointer; }
+  .cal-btn:hover { background-color: #1B1F3B !important; }
+  .cal-btn:hover a { color: #FFFFFF !important; }
+  .cta-btn { transition: background-color 0.15s ease, transform 0.15s ease; }
+  .cta-btn:hover { background-color: #A10D24 !important; transform: translateY(-2px); }
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#16161a;">
+
+<!-- Preview text -->
+<div style="display:none; font-size:1px; line-height:1px; max-height:0; max-width:0; opacity:0; overflow:hidden; mso-hide:all; font-family:sans-serif;">
+UFC day, kids classes are back, Harry &amp; Mitch fight at Eruption, and Trivia Night lands Aug 1 — here's the full card.
+</div>
+<div style="display:none; white-space:nowrap; font:15px courier; line-height:0;">
+&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#16161a;">
+<tr>
+<td align="center" style="padding: 20px 10px;">
+
+<table role="presentation" class="email-container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px;">
+
+  <!-- UTILITY BAR -->
+  <tr>
+    <td style="background-color:#1B1F3B; padding:10px 32px; text-align:center;">
+      <span class="display" style="font-size:11px; letter-spacing:4px; color:#6E7180;">MIAMI&nbsp;&nbsp;//&nbsp;&nbsp;GOLD&nbsp;COAST</span>
+    </td>
+  </tr>
+
+  <!-- HERO / MASTHEAD -->
+  <tr>
+    <td class="fluid-pad" style="background-color:#1B1F3B; padding:36px 32px 40px 32px; text-align:center;">
+      <span class="display" style="font-size:13px; letter-spacing:3px; color:#C8102E;">URBAN MUAYTHAI PRESENTS</span>
+      <h1 class="display hero-h1" style="margin:14px 0 0 0; font-size:52px; line-height:0.95; color:#FFFFFF; letter-spacing:2px;">
+        THIS FORTNIGHT'S<br>
+        <span style="color:#C8102E;">CARD</span>
+      </h1>
+      <p class="body-font" style="margin:18px 0 0 0; font-size:15px; line-height:1.6; color:#B7B9C4; max-width:440px; margin-left:auto; margin-right:auto;">
+        Fight night, footy on the big screen, kids back on the mats, and a fundraiser to close it out — big fortnight ahead, legends 🔥
+      </p>
+    </td>
+  </tr>
+
+  <!-- ROPE DIVIDER -->
+  <tr>
+    <td style="background-color:#1B1F3B; padding:0;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td height="6" style="background-color:#C8102E; font-size:0; line-height:0;">&nbsp;</td>
+        </tr>
+        <tr>
+          <td height="6" style="background-color:#F7F7F5; font-size:0; line-height:0;">&nbsp;</td>
+        </tr>
+        <tr>
+          <td height="6" style="background-color:#1B1F3B; font-size:0; line-height:0;">&nbsp;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- INTRO STRIP -->
+  <tr>
+    <td class="fluid-pad" style="background-color:#F7F7F5; padding:28px 32px 6px 32px;">
+      <p class="body-font" style="margin:0; font-size:16px; line-height:1.6; color:#1B1F3B;">Hey Urban Army! 👋 Four massive dates coming up, let's get into it.</p>
+    </td>
+  </tr>
+
+  <!-- TICKET 1 — UFC DAY -->
+  <tr>
+    <td class="fluid-pad" style="background-color:#F7F7F5; padding:20px 32px 0 32px;">
+      <table role="presentation" class="ticket-card" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:2px solid #1B1F3B;">
+        <tr>
+          <td class="stub-td" width="108" valign="middle" style="background-color:#1B1F3B; padding:22px 10px; text-align:center; border-right:2px dashed #1B1F3B;">
+            <div class="display" style="color:#B7B9C4; font-size:12px; letter-spacing:2px;">SUN</div>
+            <div class="display" style="color:#FFFFFF; font-size:42px; line-height:1;">12</div>
+            <div class="display" style="color:#C8102E; font-size:12px; letter-spacing:2px;">JULY</div>
+          </td>
+          <td class="stub-content-td" valign="top" style="padding:22px 22px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:8px;">
+              <tr><td style="background-color:#C8102E; padding:3px 9px;"><span class="display" style="color:#FFFFFF; font-size:10px; letter-spacing:1.5px;">ADMIT: EVERYONE</span></td></tr>
+            </table>
+            <h2 class="display" style="margin:0 0 8px 0; font-size:23px; color:#1B1F3B; letter-spacing:0.5px;">UFC DAY AT THE SPORTING GLOBE</h2>
+            <p class="body-font" style="margin:0 0 14px 0; font-size:14.5px; line-height:1.6; color:#3a3f55;">
+              We're taking over <strong>The Sporting Globe, Robina Town Centre</strong> to watch the fights together! Big screens, good crowd, even better company 🍻 You don't need to train with us to roll in — members, parents, mates, everyone's welcome, no worries.
+            </p>
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td class="cal-btn" style="border:2px solid #1B1F3B; padding:8px 14px;">
+                  <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=UFC%20Day%20at%20The%20Sporting%20Globe%20-%20Urban%20Muaythai&dates=20260712/20260713&details=Watching%20the%20fights%20together%20with%20the%20Urban%20Army%21%20Everyone%20welcome%20-%20members%2C%20parents%2C%20mates.&location=The%20Sporting%20Globe%2C%20Robina%20Town%20Centre" target="_blank" class="body-font" style="font-size:12.5px; font-weight:700; color:#1B1F3B; text-decoration:none; letter-spacing:0.5px;">📅&nbsp; ADD TO CALENDAR</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- TICKET 2 — KIDS CLASSES -->
+  <tr>
+    <td class="fluid-pad" style="background-color:#F7F7F5; padding:18px 32px 0 32px;">
+      <table role="presentation" class="ticket-card" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:2px solid #1B1F3B;">
+        <tr>
+          <td class="stub-td" width="108" valign="middle" style="background-color:#1B1F3B; padding:22px 10px; text-align:center; border-right:2px dashed #C8102E;">
+            <div class="display" style="color:#6E7180; font-size:12px; letter-spacing:2px;">TUE</div>
+            <div class="display" style="color:#FFFFFF; font-size:42px; line-height:1;">14</div>
+            <div class="display" style="color:#C8102E; font-size:12px; letter-spacing:2px;">JULY</div>
+          </td>
+          <td class="stub-content-td" valign="top" style="padding:22px 22px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:8px;">
+              <tr><td style="background-color:#1B1F3B; padding:3px 9px;"><span class="display" style="color:#FFFFFF; font-size:10px; letter-spacing:1.5px;">WELCOME BACK, LEGENDS</span></td></tr>
+            </table>
+            <h2 class="display" style="margin:0 0 8px 0; font-size:23px; color:#1B1F3B; letter-spacing:0.5px;">KIDS CLASSES START BACK</h2>
+            <p class="body-font" style="margin:0 0 14px 0; font-size:14.5px; line-height:1.6; color:#3a3f55;">
+              The little legends are back on the mats and we're stoked! 🥳 Usual time, usual spot — bring the energy, we'll bring the fun.
+            </p>
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td class="cal-btn" style="border:2px solid #1B1F3B; padding:8px 14px;">
+                  <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Kids%20Classes%20Resume%20-%20Urban%20Muaythai&dates=20260714/20260715&details=The%20little%20legends%20are%20back%20on%20the%20mats%21%20Usual%20time%2C%20usual%20spot." target="_blank" class="body-font" style="font-size:12.5px; font-weight:700; color:#1B1F3B; text-decoration:none; letter-spacing:0.5px;">📅&nbsp; ADD TO CALENDAR</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- TICKET 3 — ERUPTION FIGHT SHOW -->
+  <tr>
+    <td class="fluid-pad" style="background-color:#F7F7F5; padding:18px 32px 0 32px;">
+      <table role="presentation" class="ticket-card" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:2px solid #1B1F3B;">
+        <tr>
+          <td class="stub-td" width="108" valign="middle" style="background-color:#C8102E; padding:22px 10px; text-align:center; border-right:2px dashed #1B1F3B;">
+            <div class="display" style="color:#F7C9CE; font-size:12px; letter-spacing:2px;">FRI</div>
+            <div class="display" style="color:#FFFFFF; font-size:42px; line-height:1;">24</div>
+            <div class="display" style="color:#1B1F3B; font-size:12px; letter-spacing:2px;">JULY</div>
+          </td>
+          <td class="stub-content-td" valign="top" style="padding:22px 22px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:8px;">
+              <tr><td style="background-color:#1B1F3B; padding:3px 9px;"><span class="display" style="color:#C8102E; font-size:10px; letter-spacing:1.5px;">FIGHT NIGHT</span></td></tr>
+            </table>
+            <h2 class="display" style="margin:0 0 8px 0; font-size:23px; color:#1B1F3B; letter-spacing:0.5px;">ERUPTION FIGHT SHOW</h2>
+            <p class="body-font" style="margin:0 0 14px 0; font-size:14.5px; line-height:1.6; color:#3a3f55;">
+              Two of our own are stepping into the ring and we want the whole gym behind them! Come make some noise 🔥
+            </p>
+
+            <!-- fighter chips -->
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="background-color:#F7F7F5; border:2px solid #1B1F3B; padding:6px 12px; margin-right:8px;">
+                  <span class="display" style="font-size:13px; color:#1B1F3B; letter-spacing:1px;">🥊 HARRY</span>
+                </td>
+                <td width="8">&nbsp;</td>
+                <td style="background-color:#F7F7F5; border:2px solid #1B1F3B; padding:6px 12px;">
+                  <span class="display" style="font-size:13px; color:#1B1F3B; letter-spacing:1px;">🥊 MITCH</span>
+                </td>
+              </tr>
+            </table>
+
+            <!-- cancelled stamp -->
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:16px; border:2px dashed #1B1F3B;">
+              <tr>
+                <td style="padding:12px 14px;">
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                      <td class="stamp-cell" style="background-color:#1B1F3B; padding:4px 10px; transform:rotate(-4deg); mso-hide:all;">
+                        <span class="display" style="color:#FFFFFF; font-size:11px; letter-spacing:1.5px;">CANCELLED</span>
+                      </td>
+                      <td width="10">&nbsp;</td>
+                      <td class="body-font" style="font-size:13.5px; line-height:1.5; color:#3a3f55;">
+                        <strong>Sparring's taking the night off</strong> — we're all ringside cheering on Harry &amp; Mitch instead 📣 Regular classes run as normal.
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:14px;">
+              <tr>
+                <td class="cal-btn" style="border:2px solid #1B1F3B; padding:8px 14px;">
+                  <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Eruption%20Fight%20Show%20-%20Harry%20%26%20Mitch%20Fighting&dates=20260724/20260725&details=Two%20of%20our%20own%20are%20stepping%20into%20the%20ring%21%20Come%20make%20some%20noise%20for%20Harry%20and%20Mitch.%20Note%3A%20sparring%20classes%20are%20cancelled%20tonight." target="_blank" class="body-font" style="font-size:12.5px; font-weight:700; color:#1B1F3B; text-decoration:none; letter-spacing:0.5px;">📅&nbsp; ADD TO CALENDAR</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- TICKET 4 — TRIVIA NIGHT -->
+  <tr>
+    <td class="fluid-pad" style="background-color:#F7F7F5; padding:18px 32px 0 32px;">
+      <table role="presentation" class="ticket-card" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:2px solid #1B1F3B;">
+        <tr>
+          <td class="stub-td" width="108" valign="middle" style="background-color:#1B1F3B; padding:22px 10px; text-align:center; border-right:2px dashed #C8102E;">
+            <div class="display" style="color:#B7B9C4; font-size:12px; letter-spacing:2px;">SAT</div>
+            <div class="display" style="color:#FFFFFF; font-size:42px; line-height:1;">01</div>
+            <div class="display" style="color:#C8102E; font-size:12px; letter-spacing:2px;">AUG</div>
+          </td>
+          <td class="stub-content-td" valign="top" style="padding:22px 22px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:8px;">
+              <tr><td style="background-color:#C8102E; padding:3px 9px;"><span class="display" style="color:#FFFFFF; font-size:10px; letter-spacing:1.5px;">TEAMS UP // FUNDRAISER</span></td></tr>
+            </table>
+            <h2 class="display" style="margin:0 0 8px 0; font-size:23px; color:#1B1F3B; letter-spacing:0.5px;">TRIVIA NIGHT</h2>
+            <p class="body-font" style="margin:0 0 14px 0; font-size:14.5px; line-height:1.6; color:#3a3f55;">
+              Grab your smartest mates (or your most confident ones) for a night of prizes, banter, and questionable general knowledge — all for a great cause 🍻 Team sign-up details dropping soon, so get your crew ready!
+            </p>
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td class="cal-btn" style="border:2px solid #1B1F3B; padding:8px 14px;">
+                  <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Trivia%20Night%20Fundraiser%20-%20Urban%20Muaythai&dates=20260801/20260802&details=Grab%20your%20smartest%20mates%20for%20a%20night%20of%20prizes%2C%20banter%20and%20trivia%20-%20all%20for%20a%20great%20cause%21%20Team%20details%20coming%20soon." target="_blank" class="body-font" style="font-size:12.5px; font-weight:700; color:#1B1F3B; text-decoration:none; letter-spacing:0.5px;">📅&nbsp; ADD TO CALENDAR</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- THE FULL CARD (RECAP) -->
+  <tr>
+    <td class="fluid-pad" style="background-color:#F7F7F5; padding:34px 32px 0 32px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#1B1F3B;">
+        <tr>
+          <td style="padding:18px 22px 6px 22px;">
+            <span class="display" style="color:#C8102E; font-size:14px; letter-spacing:2px;">THE FULL CARD</span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:4px 22px 20px 22px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td class="recap-label body-font" width="110" style="padding:9px 0; border-bottom:1px solid #2a2a30; font-size:13px; color:#FFFFFF; font-weight:700;">JUL 12 — SUN</td>
+                <td class="body-font" style="padding:9px 0; border-bottom:1px solid #2a2a30; font-size:13px; color:#B7B9C4;">UFC Day @ The Sporting Globe Robina — everyone welcome</td>
+              </tr>
+              <tr>
+                <td class="recap-label body-font" width="110" style="padding:9px 0; border-bottom:1px solid #2a2a30; font-size:13px; color:#FFFFFF; font-weight:700;">JUL 14 — TUE</td>
+                <td class="body-font" style="padding:9px 0; border-bottom:1px solid #2a2a30; font-size:13px; color:#B7B9C4;">Kids classes resume</td>
+              </tr>
+              <tr>
+                <td class="recap-label body-font" width="110" style="padding:9px 0; border-bottom:1px solid #2a2a30; font-size:13px; color:#FFFFFF; font-weight:700;">JUL 24 — FRI</td>
+                <td class="body-font" style="padding:9px 0; border-bottom:1px solid #2a2a30; font-size:13px; color:#B7B9C4;">Eruption Fight Show — Harry &amp; Mitch fighting (sparring cancelled)</td>
+              </tr>
+              <tr>
+                <td class="recap-label body-font" width="110" style="padding:9px 0; font-size:13px; color:#FFFFFF; font-weight:700;">AUG 01 — SAT</td>
+                <td class="body-font" style="padding:9px 0; font-size:13px; color:#B7B9C4;">Trivia Night fundraiser</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- CTA -->
+  <tr>
+    <td class="fluid-pad" style="background-color:#F7F7F5; padding:34px 32px 8px 32px; text-align:center;">
+      <p class="body-font" style="margin:0 0 20px 0; font-size:16px; line-height:1.6; color:#1B1F3B;">
+        Mark the dates, back the team, and come be part of it — One Team, One Fight 🔥
+      </p>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 auto;">
+        <tr>
+          <td class="cta-btn" style="background-color:#C8102E; padding:16px 40px;">
+            <a href="#" class="display" style="font-size:16px; color:#FFFFFF; text-decoration:none; letter-spacing:1.5px;">I'M IN 👊</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- SIGN OFF -->
+  <tr>
+    <td class="fluid-pad" style="background-color:#F7F7F5; padding:26px 32px 32px 32px; text-align:center;">
+      <p class="body-font" style="margin:0 0 8px 0; font-size:15px; color:#1B1F3B;">See you on the mats 👊</p>
+      <span class="display" style="font-size:14px; color:#1B1F3B; letter-spacing:1px;">URBAN ARMY 💪</span>
+    </td>
+  </tr>
+
+  <!-- FOOTER -->
+  <tr>
+    <td style="background-color:#1B1F3B; padding:22px 32px; text-align:center;">
+      <p class="body-font" style="margin:0; font-size:12px; color:#6E7180; line-height:1.6;">
+        Urban Muaythai &nbsp;•&nbsp; Miami &amp; Gold Coast
+      </p>
+      <p class="body-font" style="margin:8px 0 0 0; font-size:12px; color:#6E7180; line-height:1.6;">
+        You're on this list because you're part of the Urban Army.
+      </p>
+    </td>
+  </tr>
+
+</table>
+
+</td>
+</tr>
+</table>
+
+</body>
+</html>
